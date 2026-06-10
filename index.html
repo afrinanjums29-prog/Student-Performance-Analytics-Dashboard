@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Student Management System</h1>
+    </header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+        <div class="card">
+            <h3>Total Students</h3>
+            <p id="totalStudents">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Class Average</h3>
+            <p id="classAverage">0%</p>
+        </div>
+
+        <div class="card">
+            <h3>Top Score</h3>
+            <p id="topScore">0%</p>
+        </div>
+    </section>
+
+    <!-- Student Form -->
+    <section class="student-form">
+        <h2>Add Student</h2>
+        <form id="studentForm">
+            <input type="number" id="studentId" placeholder="Student ID">
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="number" id="javaMarks" placeholder="Java Marks">
+            <input type="number" id="dbmsMarks" placeholder="DBMS Marks">
+            <input type="number" id="osMarks" placeholder="OS Marks">
+            <input type="number" id="dsMarks" placeholder="DS Marks">
+            <input type="number" id="seMarks" placeholder="SE Marks">
+            <button type="submit">
+                Add Student
+            </button>
+        </form>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <input type="text"
+               id="searchStudent"
+               placeholder="Search Student by ID">
+    </section>
+
+    <!-- clear students-->
+     <button class="clear-btn" onclick="clearAllStudents()"> Clear All Students</button>
+
+    <!-- Students Table -->
+    <section class="table-section">
+        <h2>Student Records</h2>
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Total</th>
+                <th>Percentage</th>
+                <th>Grade</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody id="studentTableBody">
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Top 5 Students -->
+    <section class="top-students">
+        <h2>Top 5 Students</h2>
+        <div id="topStudentsList">
+        </div>
+    </section>
+
+    <!-- Performance Chart -->
+    <section class="performance-chart">
+        <h2>Student Performance</h2>
+        <canvas id="studentChart"></canvas>
+        <section class="performance-chart"></section>
+        <h2> Top 5 Students Performance</h2>
+        <canvas id="topStudentsChart"></canvas>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
