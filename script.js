@@ -2,7 +2,6 @@ let students =
 JSON.parse(localStorage.getItem("students")) || [];
 if(students.length === 0){
     students = [
-
         {
             id:"101",
             name:"Afrin",
