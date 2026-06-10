@@ -1,5 +1,69 @@
 let students = 
 JSON.parse(localStorage.getItem("students")) || [];
+if(students.length === 0){
+    students = [
+
+        {
+            id:"101",
+            name:"Afrin",
+            java:75, dbms:76, os:84, ds:83, se:67,
+            total:385, percentage:"77.00", grade:"A"
+        },
+        {
+            id:"102",
+            name:"Anjum",
+            java:80, dbms:79, os:85, ds:82, se:69,
+            total:395, percentage:"79.00", grade:"A"
+        },
+        {
+            id:"103",
+            name:"Fathima",
+            java:76, dbms:77, os:84, ds:84, se:84,
+            total:405, percentage:"81.00", grade:"A"
+        },
+        {
+            id:"104",
+            name:"Sara",
+            java:70,
+            dbms:72, os:68, ds:75, se:71, 
+            total:356, percentage:"71.20", grade:"B"
+        },
+        {
+            id:"105",
+            name:"Banu",
+            java:74, dbms:73, os:76, ds:75, se:72,
+            total:370, percentage:"74.00", grade:"B"
+        },
+        {
+            id:"106",
+            name:"Shashi",
+            java:65, dbms:68, os:70, ds:69, se:67,
+            total:389, percentage:"67.80",  grade:"B"
+        },
+        {
+            id:"107",
+            name:"Mohana",
+            java:72, dbms:74, os:70, ds:71, se:72, 
+            total:359, percentage:"71.80", grade:"B"
+        },
+        {
+            id:"108",
+            name:"Saba",
+            java:60, dbms:62, os:65, ds:64, se:65,
+            total:316, percentage:"63.20", grade:"B"
+        },
+        {
+            id:"109",
+            name:"Ayesha",
+            java:88, dbms:90, os:85, ds:87, se:89, 
+            total:439, percentage:"87.80", grade:"A"
+        }
+    ];
+    localStorage.setItem(
+        "students",
+        JSON.stringify(students)
+    );
+}
 let studentChart = null;
 let topChart = null;
 let editMode = false;
